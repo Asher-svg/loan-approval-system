@@ -260,7 +260,7 @@ def create_input_form(feature_columns):
     
     if 'ApplicantIncome' in feature_columns:
         inputs['ApplicantIncome'] = st.sidebar.number_input(
-            "**Applicant Income (₹)**", 
+            "**Applicant Income (PKR)**", 
             min_value=0, 
             value=5000,
             step=1000,
@@ -270,7 +270,7 @@ def create_input_form(feature_columns):
     
     if 'CoapplicantIncome' in feature_columns:
         inputs['CoapplicantIncome'] = st.sidebar.number_input(
-            "**Coapplicant Income (₹)**", 
+            "**Coapplicant Income (PKR)**", 
             min_value=0, 
             value=0,
             step=1000,
@@ -283,7 +283,7 @@ def create_input_form(feature_columns):
     
     if 'LoanAmount' in feature_columns:
         inputs['LoanAmount'] = st.sidebar.number_input(
-            "**Loan Amount (₹)**", 
+            "**Loan Amount (PKR)**", 
             min_value=0, 
             value=100000,
             step=10000,
